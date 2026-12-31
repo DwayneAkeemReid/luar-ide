@@ -3,7 +3,7 @@ description: Something Luar could do
 labels: [enhancement]
 body:
   - type: textarea
-    attributes: { label: What would you like to do that is hard today? }
+    attributes: { label: "What would you like to do that is hard today?" }
     validations: { required: true }
   - type: textarea
-    attributes: { label: How could it work? }
+    attributes: { label: "How could it work?" }
