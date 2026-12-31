@@ -2,6 +2,16 @@
 
 The newest version is first.
 
+## 0.31.2, 31 December 2026
+
+**New**
+- **Luar Icons** in the icon maker: nearly 2,000 objects in five shaded styles, beside the ones in one color. They come along with Luar and work without internet
+- **Look for new icons** asks GitHub when you press it, and never by itself. Every download is checked, and only shapes and colors are let in
+- The makers of the icons are written into `CREDITS.txt` of your project, and Publish reminds you to name them
+
+**Changed**
+- Logos of companies and signs that are trademarks are no longer among the objects. Icons that you already use stay as they are
+
 ## 0.31.1, 31 December 2026
 
 - **New licence.** Luar is no longer under the MIT License: all rights are reserved. Everybody may use it on all their computers, also to earn money. What you make with it is yours, and the parts of ours that go along with your programs cost nothing. Copies up to 0.31.0 keep the licence that they came with

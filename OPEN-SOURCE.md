@@ -2,7 +2,7 @@
 
 Luar itself is not open source. It contains software by others, and each part keeps its own licence. The full list with all notices is in every download: `NOTICE.txt` beside the program, and **Help**, **About Luar** inside it.
 
-Some of these licences, the GNU ones above all, give you a right to the source code. Here is where it is, for the versions inside Luar 0.31.1. Does one of the links not work? Write to reforgedstudiosjm(at)gmail.com, and we help you get it.
+Some of these licences, the GNU ones above all, give you a right to the source code. Here is where it is, for the versions inside Luar 0.31.2. Does one of the links not work? Write to reforgedstudiosjm(at)gmail.com, and we help you get it.
 
 ## In both downloads
 

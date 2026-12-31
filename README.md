@@ -15,14 +15,14 @@
 
 Luar is a programming studio for Lua, C, C++, Zig and Python on Linux and Windows. In Lua you also draw windows, write what their buttons do, and publish the result as one file that runs without installing anything.
 
-> **Version 0.31.1 is a free preview.** It is tested automatically on Linux, and on Windows through Wine. It has not been tried on many real computers yet.
+> **Version 0.31.2 is a free preview.** It is tested automatically on Linux, and on Windows through Wine. It has not been tried on many real computers yet.
 
 ## Download
 
 | System | File | Then |
 |---|---|---|
-| **Windows 10 and 11**, 64-bit | [LuaSDK-windows-x64.zip](https://github.com/DwayneAkeemReid/luar-ide/releases/latest/download/LuaSDK-windows-x64.zip), 303 MB | Unpack it and open `LuaSDK.exe`. If Windows warns that it does not know the file, choose *More info*, then *Run anyway* |
-| **Linux**, 64-bit PC, glibc 2.28 or newer | [LuaSDK-x86_64.zip](https://github.com/DwayneAkeemReid/luar-ide/releases/latest/download/LuaSDK-x86_64.zip), 343 MB | Unpack it, allow `LuaSDK-x86_64.AppImage` to run as a program, and open it |
+| **Windows 10 and 11**, 64-bit | [LuaSDK-windows-x64.zip](https://github.com/DwayneAkeemReid/luar-ide/releases/latest/download/LuaSDK-windows-x64.zip), 304 MB | Unpack it and open `LuaSDK.exe`. If Windows warns that it does not know the file, choose *More info*, then *Run anyway* |
+| **Linux**, 64-bit PC, glibc 2.28 or newer | [LuaSDK-x86_64.zip](https://github.com/DwayneAkeemReid/luar-ide/releases/latest/download/LuaSDK-x86_64.zip), 344 MB | Unpack it, allow `LuaSDK-x86_64.AppImage` to run as a program, and open it |
 
 Lua, Python, a C compiler, Git and the lessons are inside. On Linux, programs with windows need glibc 2.34 or newer, as in Ubuntu 22.04.
 
@@ -36,7 +36,7 @@ Lua, Python, a C compiler, Git and the lessons are inside. On Linux, programs wi
 | | |
 |---|---|
 | **Form designer** | Toolbox, properties and events, with design and code side by side |
-| **Icon maker** | Letters, more than 2,000 objects, emoji, or your own file |
+| **Icon maker** | Letters, nearly 2,000 objects in six styles, emoji, or your own file |
 | **Publish** | One `.exe` on Windows or one `.AppImage` on Linux |
 | **Mistakes, live** | Common mistakes are named while you type, many with a one-press repair |
 | **Debugger and tests** | For Lua, Python, C and C++ |
@@ -68,6 +68,7 @@ If Luar is useful to you, you can help pay for its development. Support is taken
 | **Tether** (USDT) | Ethereum (ERC20) | *To follow* |
 | **Tether** (USDT) | Tron (TRC20) | *To follow* |
 | **USD Coin** (USDC) | Ethereum (ERC20) | *To follow* |
+| **USD Coin** (USDC) | Solana (SPL) | *To follow* |
 | **Solana** (SOL) | Solana | *To follow* |
 | **Cosmos** (ATOM) | Cosmos Hub | *To follow* |
 | **Injective** (INJ) | Injective | *To follow* |
