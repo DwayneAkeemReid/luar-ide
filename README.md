@@ -13,7 +13,7 @@
   <a href="CHANGELOG.md"><b>Changes</b></a>
 </p>
 
-Luar is a programming studio for Lua and Python on Linux and Windows. You draw a window, write what its buttons do, and publish the result as one file that runs without installing anything.
+Luar is a programming studio for Lua, C, C++, Zig and Python on Linux and Windows. In Lua you also draw windows, write what their buttons do, and publish the result as one file that runs without installing anything.
 
 > **Version 0.31.1 is a free preview.** It is tested automatically on Linux, and on Windows through Wine. It has not been tried on many real computers yet.
 
@@ -41,6 +41,40 @@ Lua, Python, a C compiler, Git and the lessons are inside. On Linux, programs wi
 | **Mistakes, live** | Common mistakes are named while you type, many with a one-press repair |
 | **Debugger and tests** | For Lua, Python, C and C++ |
 | **Learning** | Lessons, a reference, an explanation of any line, and a user guide with 112 lessons |
+
+## Languages
+
+| Language | Write and run | Debug | Lessons | Windows and Publish |
+|---|---|---|---|---|
+| **Lua** 5.1 to 5.5, LuaJIT | Yes | Yes | Yes | Yes |
+| **C and C++** | Yes | Yes | Yes | As modules for Lua |
+| **Zig** 0.17 | Yes | No | Yes | No |
+| **Python** 3.8 and newer | Yes | Yes | [Planned](ROADMAP.md) | [Planned](ROADMAP.md) |
+
+## Support Luar
+
+If Luar is useful to you, you can help pay for its development. Support is taken in cryptocurrency only, and it goes straight to the wallet of Reforged Studios Limited.
+
+> **The addresses are not here yet. Please do not send anything until they are.**
+
+| Coin | Network | Address |
+|---|---|---|
+| **Bitcoin** (BTC) | Bitcoin | *To follow* |
+| **Ethereum** (ETH) | Ethereum | *To follow* |
+| **Litecoin** (LTC) | Litecoin | *To follow* |
+| **BNB** (BNB) | BNB Smart Chain (BEP20) | *To follow* |
+| **Polygon** (POL) | Polygon | *To follow* |
+| **Tron** (TRX) | Tron | *To follow* |
+| **Tether** (USDT) | Ethereum (ERC20) | *To follow* |
+| **Tether** (USDT) | Tron (TRC20) | *To follow* |
+| **USD Coin** (USDC) | Ethereum (ERC20) | *To follow* |
+| **Solana** (SOL) | Solana | *To follow* |
+| **Cosmos** (ATOM) | Cosmos Hub | *To follow* |
+| **Injective** (INJ) | Injective | *To follow* |
+| **XRP** (XRP) | XRP Ledger | *To follow* |
+| **Stellar** (XLM) | Stellar | *To follow* |
+
+Send only the coin named on the line, and only on its network. Anything else may be lost, and a payment cannot be taken back. The addresses are only on this website and in our repository on GitHub, so do not trust one from anywhere else.
 
 ## Help and ideas
 
