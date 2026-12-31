@@ -1,0 +1,49 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.png">
+    <img src="docs/images/banner-light.png" alt="Luar. Draw windows, write the code, give away one file. Beside it, a form for guest house bookings in the designer." width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://dwayneakeemreid.github.io/luar-ide/"><b>Website</b></a> ·
+  <a href="https://github.com/DwayneAkeemReid/luar-ide/releases/latest"><b>Download</b></a> ·
+  <a href="https://dwayneakeemreid.github.io/luar-ide/guide.html"><b>User guide</b></a> ·
+  <a href="ROADMAP.md"><b>Roadmap</b></a> ·
+  <a href="CHANGELOG.md"><b>Changes</b></a>
+</p>
+
+Luar is a programming studio for Lua and Python on Linux and Windows. You draw a window, write what its buttons do, and publish the result as one file that runs without installing anything.
+
+> **Version 0.31.1 is a free preview.** It is tested automatically on Linux, and on Windows through Wine. It has not been tried on many real computers yet.
+
+## Download
+
+| System | File | Then |
+|---|---|---|
+| **Windows 10 and 11**, 64-bit | [LuaSDK-windows-x64.zip](https://github.com/DwayneAkeemReid/luar-ide/releases/latest/download/LuaSDK-windows-x64.zip), 303 MB | Unpack it and open `LuaSDK.exe`. If Windows warns that it does not know the file, choose *More info*, then *Run anyway* |
+| **Linux**, 64-bit PC, glibc 2.28 or newer | [LuaSDK-x86_64.zip](https://github.com/DwayneAkeemReid/luar-ide/releases/latest/download/LuaSDK-x86_64.zip), 343 MB | Unpack it, allow `LuaSDK-x86_64.AppImage` to run as a program, and open it |
+
+Lua, Python, a C compiler, Git and the lessons are inside. On Linux, programs with windows need glibc 2.34 or newer, as in Ubuntu 22.04.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/designer-dark.webp">
+  <img src="docs/images/designer-light.webp" alt="The form designer: the toolbox on the left, the form in the middle, its properties on the right" width="100%">
+</picture>
+
+## What it does
+
+| | |
+|---|---|
+| **Form designer** | Toolbox, properties and events, with design and code side by side |
+| **Icon maker** | Letters, more than 2,000 objects, emoji, or your own file |
+| **Publish** | One `.exe` on Windows or one `.AppImage` on Linux |
+| **Mistakes, live** | Common mistakes are named while you type, many with a one-press repair |
+| **Debugger and tests** | For Lua, Python, C and C++ |
+| **Learning** | Lessons, a reference, an explanation of any line, and a user guide with 112 lessons |
+
+## Help and ideas
+
+[Report a problem or suggest something](https://github.com/DwayneAkeemReid/luar-ide/issues/new/choose), or write to reforgedstudiosjm(at)gmail.com. This repository holds the downloads and the website. The source code is not public.
+
+Developed by **Dwayne Akeem Reid**, **Reforged Studios Limited**, Kingston, Jamaica. Copyright © 2026, all rights reserved. What you make with Luar is yours. See [the licence](LICENSE.txt) and [the open-source parts inside](OPEN-SOURCE.md).

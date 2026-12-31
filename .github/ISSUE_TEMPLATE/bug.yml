@@ -1,0 +1,18 @@
+name: Something is wrong
+description: Luar did something other than you expected
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What did you do?, description: The steps, one after another }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What happened, and what did you expect? }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Version, description: "In Luar: Help, About Luar", placeholder: "0.31.1" }
+    validations: { required: true }
+  - type: dropdown
+    attributes: { label: System, options: [Windows 11, Windows 10, Linux with X11, Linux with Wayland] }
+    validations: { required: true }
+  - type: dropdown
+    attributes: { label: Language of the project, options: [Lua, Python, C or C++, Zig, None of them] }

@@ -1,0 +1,85 @@
+LUAR AND LUA SDK: LICENCE
+
+Copyright (c) 2026 Dwayne Akeem Reid, Reforged Studios Limited. All rights reserved.
+
+Developer: Dwayne Akeem Reid
+Company:   Reforged Studios Limited, Kingston, Jamaica
+Email:     reforgedstudiosjm(at)gmail.com
+
+In this licence, "we" is Reforged Studios Limited, and "the program" is Luar, Lua SDK, the
+Lua SDK Launcher and Luar Forms, with their lessons, guide and artwork. By using the program
+you agree to this licence. If you do not agree, do not use it, and delete your copies.
+
+
+1. WHAT YOU MAY DO
+
+You may install and use this version of the program, on as many of your own computers as you
+like, at home, at school and at work, and also to earn money. You may make copies for your own
+backup. If you paid for your copy, the terms that you were shown when you bought it say how
+many people may use it, and they come first where they differ from this paragraph.
+
+
+2. WHAT YOU MAKE IS YOURS
+
+Programs, forms, texts and icons that you make with the program belong to you, also those that
+grew out of a template, an example or code that the program wrote for you. You may give them
+away or sell them, with a licence of your own choice, and you owe us nothing.
+
+
+3. OUR PARTS INSIDE YOUR PROGRAMS
+
+Some of our parts have to go along so that your programs can run: Luar Forms (forms.lua,
+forms_core and its fonts), the starter that the page Publish puts into a finished file, and
+the files that the program copies into your project, such as the test kit. You may pass these
+parts on as a part of your own programs, without paying, for ever and also to be sold. You may
+change those that come to you as readable Lua, Python or C. You may not offer them by themselves
+or as a part of a tool that makes other programs, and the notices in them have to stay. Parts by
+others in Luar Forms have licences of their own: see lib/forms/LICENSES.txt.
+
+
+4. WHAT YOU MAY NOT DO
+
+Without our written permission you may not:
+
+  - pass on, sell, rent, lend or publish the program itself, whole or in part, or put it on
+    a server for others to use or download;
+  - change the program, or make another product out of it;
+  - take it apart to find out its source code, or remove its notices.
+
+These limits do not apply where the law allows something that a licence cannot forbid, nor
+where the licence of a part made by others allows it. In particular, you may exchange the
+libraries under the GNU LGPL for versions that you have changed, and examine the program as far
+as finding faults in such changes needs it.
+
+
+5. PARTS MADE BY OTHERS
+
+The program contains software by others: Lua, Python, Qt, Git, Zig and more. Each part keeps
+its own licence, and nothing here takes away a right that such a licence gives you. NOTICE.txt
+and THIRD-PARTY.txt list these parts.
+
+
+6. NEW VERSIONS
+
+This licence is for the version that it came with. We may offer later versions with other terms
+or for a price. What you were allowed to do with this version stays allowed.
+
+
+7. NO GUARANTEE
+
+The program is given "as is", as far as the law allows. We do not promise that it is free of
+faults or fit for a certain purpose. As far as the law allows, we are not liable for damage or
+loss that comes from using it, or from not being able to use it, and never for more than what
+you paid us for your copy. Keep backups of your work. Rights that the law gives you as a
+consumer, and that cannot be taken away by a licence, stay untouched.
+
+
+8. END, AND LAW
+
+If you break this licence and do not put it right within 30 days after we have written to you,
+your right to use the program ends. Paragraph 2, and what you have already passed on under
+paragraph 3, stay as they are. The law of Jamaica applies, unless the law of your own country
+protects you as a consumer better.
+
+
+Other wishes, such as a licence for a school or passing the program on? Write to us.

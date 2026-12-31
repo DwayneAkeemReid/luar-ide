@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luar: draw windows, write the code, give away one file</title>
+<meta name="description" content="A programming studio for Lua and Python on Linux and Windows. Draw a window, write what it does, and publish one file that anybody can start.">
+<meta property="og:title" content="Luar"><meta property="og:description" content="Draw a window, write what it does, give it away. A programming studio for Lua and Python on Linux and Windows."><meta property="og:image" content="https://dwayneakeemreid.github.io/luar-ide/images/card.png"><meta property="og:type" content="website">
+<link rel="icon" href="images/luar.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<div class="sky">
+  <header class="wide">
+    <a class="name" href="#top"><img src="images/luar.svg" alt="" width="30" height="30">Luar</a>
+    <nav aria-label="Page"><a href="guide.html">User guide</a><a href="#questions">Questions</a><a href="https://github.com/DwayneAkeemReid/luar-ide/blob/main/ROADMAP.md">Roadmap</a><a href="#download">Download</a></nav>
+  </header>
+  <div class="hero wide" id="top">
+    <div class="pitch">
+      <h1><span>Draw a window.</span> <span>Write what it does.</span> <span>Give it away.</span></h1>
+      <p>Luar is a programming studio for Lua and Python, on Linux and Windows. Your program becomes one file, and whoever gets it has nothing to install.</p>
+      <div class="choices" id="choices">
+        <a class="get" data-system="windows" href="https://github.com/DwayneAkeemReid/luar-ide/releases/latest/download/LuaSDK-windows-x64.zip">Download for Windows</a>
+        <a class="get" data-system="linux" href="https://github.com/DwayneAkeemReid/luar-ide/releases/latest/download/LuaSDK-x86_64.zip">Download for Linux</a>
+      </div>
+      <p class="small">Version 0.31.1, a free preview. About 300 MB, with everything inside.</p>
+    </div>
+    <div class="live" id="live">
+      <div class="window"><div class="title">Guest house bookings</div><div class="face"><img class="stand" src="images/form.png" alt="A form for guest house bookings, made in Luar" width="920" height="632"><canvas id="form" tabindex="0" role="application" aria-label="A form made in Luar. The arrow keys move the part that is chosen below."></canvas><i id="mark" aria-hidden="true"></i></div></div>
+      <div class="tools">
+        <p class="hint">This form is real. Drag its parts, or change one here.</p>
+        <label class="row">Part <select id="part"></select></label>
+        <label class="row" id="wordsrow">Text <input id="words" spellcheck="false" maxlength="40" autocomplete="off"></label>
+        <div class="row" id="colors" role="group" aria-label="BackColor"><span>BackColor</span><span class="set"><button value="#2f4bc7" style="background:#2f4bc7" aria-label="Blue"></button><button value="#15803d" style="background:#15803d" aria-label="Green"></button><button value="#b4235a" style="background:#b4235a" aria-label="Pink"></button><button value="#1b1c20" style="background:#1b1c20" aria-label="Black"></button><button value="" style="background:#fff" aria-label="The usual one"></button></span></div>
+        <div class="row" id="icons" role="group" aria-label="Icon"><span>Icon</span><span class="set"><button value="plus-lg.svg" aria-label="Plus"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2"/></svg></button><button value="calendar-check.svg" aria-label="Calendar"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M10.854 7.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 9.793l2.646-2.647a.5.5 0 0 1 .708 0"/><path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z"/></svg></button><button value="heart-fill.svg" aria-label="Heart"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 1.314C12.438-3.248 23.534 4.735 8 15-7.534 4.736 3.562-3.248 8 1.314"/></svg></button><button value="moon-stars.svg" aria-label="Moon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278M4.858 1.311A7.27 7.27 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.32 7.32 0 0 0 5.205-2.162q-.506.063-1.029.063c-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286"/><path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.73 1.73 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.73 1.73 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.73 1.73 0 0 0 1.097-1.097zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"/></svg></button></span></div>
+        <pre id="file" aria-label="What Luar writes into the form file"></pre>
+        <button class="again" id="again">Start over</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+<section class="wide step">
+  <div class="say"><h2>Draw it</h2><p>Pull buttons, lists, tabs and menus from the toolbox onto the form. Change what they look like on the right. The form file stays plain text, so you can read it, compare it and undo everything.</p><p>The icon maker draws an icon from a letter, more than 2,000 objects, or an emoji. It also takes your own .ico, .png or .svg file.</p></div>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="images/designer-dark.webp"><img src="images/designer-light.webp" alt="The designer: toolbox, form and properties" width="2040" height="1200"></picture>
+</section>
+<section class="wide step">
+  <div class="say"><h2>Write what it does</h2><p>Press a button twice in the designer, and you are inside its function. Luar suggests what comes next and names mistakes while you type. Many of them it repairs with one press.</p><p>Not sure about a line? Luar explains it in words.</p></div>
+  <img src="images/py-mistake.webp" alt="A mistake in a Python program is explained, with a button that repairs it" width="1800" height="1071" loading="lazy">
+</section>
+<section class="wide step">
+  <div class="say"><h2>Find out why it went wrong</h2><p>Stop at any line and look at every value. Go on step by step, in Lua, Python, C and C++. Run your tests on every version that you have, and see which lines no test has touched.</p></div>
+  <img src="images/py-debug.webp" alt="The debugger waits on a line and shows the values of all variables" width="1800" height="1071" loading="lazy">
+</section>
+<section class="wide step">
+  <div class="say"><h2>Give it away</h2><p>Publish makes one .exe on Windows or one .AppImage on Linux. Your code, its packages and its pictures are inside. Send the file, and the other person opens it.</p><p>What you make is yours. You may sell it, and you owe us nothing.</p></div>
+  <img src="images/publish.webp" alt="The page Publish with name, icon, version and the finished file" width="1140" height="1025" loading="lazy" class="tall">
+</section>
+
+<section class="wide plain">
+  <h2>What works in which language</h2>
+  <div class="scroll"><table>
+    <thead><tr><th scope="col">Language</th><th scope="col">Write and run</th><th scope="col">Debugger</th><th scope="col">Lessons</th><th scope="col">Windows and Publish</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Lua 5.1 to 5.5, LuaJIT</th><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+      <tr><th scope="row">Python 3.8 and newer</th><td>Yes</td><td>Yes</td><td class="no">Planned</td><td class="no">Planned</td></tr>
+      <tr><th scope="row">C and C++</th><td>Yes</td><td>Yes</td><td>Yes</td><td>As parts of Lua programs</td></tr>
+      <tr><th scope="row">Zig 0.17</th><td>Yes</td><td class="no">No</td><td>Yes</td><td class="no">No</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="moonrise" id="download"><div class="wide">
+  <h2>Download Luar 0.31.1</h2>
+  <div class="two">
+    <div><h3>Windows 10 and 11</h3><p>64-bit. Unpack the file and open LuaSDK.exe.</p><p>Windows may say that it does not know the file, because it is not signed yet. Choose “More info”, then “Run anyway”.</p><a class="get" href="https://github.com/DwayneAkeemReid/luar-ide/releases/latest/download/LuaSDK-windows-x64.zip">Download for Windows</a><span class="small">303 MB</span></div>
+    <div><h3>Linux</h3><p>64-bit PC, from about 2018 on, such as Ubuntu 20.04, Linux Mint 20 or Debian 10. Programs with windows need a system from 2022 or newer.</p><p>Unpack the file. Allow LuaSDK-x86_64.AppImage to run as a program in its properties, then open it.</p><a class="get" href="https://github.com/DwayneAkeemReid/luar-ide/releases/latest/download/LuaSDK-x86_64.zip">Download for Linux</a><span class="small">343 MB</span></div>
+  </div>
+  <p class="small">Older versions, checksums and what has changed are on the <a href="https://github.com/DwayneAkeemReid/luar-ide/releases">page with all releases</a>.</p>
+</div></section>
+
+<section class="wide plain" id="questions">
+  <h2>Questions</h2>
+  <details><summary>What does it cost?</summary><p>This preview is free, also for work. Later versions may cost something or ask for support. What you were allowed to do with this one stays allowed.</p></details>
+  <details><summary>How finished is it?</summary><p>It is a preview. Every version is tested automatically on Linux, and on Windows through Wine. It has not been tried on many real computers yet, so keep copies of your work and tell us what goes wrong.</p></details>
+  <details><summary>I have never programmed. Is it for me?</summary><p>Yes. The lessons start from nothing, and the <a href="guide.html">user guide</a> goes with you from the first window to the finished file.</p></details>
+  <details><summary>Does it need the internet?</summary><p>No. Lua, Python, a C compiler, Git and the lessons come inside. It goes online only when you ask for a package, another version or an online assistant.</p></details>
+  <details><summary>Is it open source?</summary><p>No. Luar belongs to Reforged Studios Limited. It contains open-source parts by others, which keep their own licences: here is <a href="https://github.com/DwayneAkeemReid/luar-ide/blob/main/OPEN-SOURCE.md">the list, with their source code</a>.</p></details>
+  <details><summary>Is there a version for the Mac?</summary><p>No, and none is planned. The work goes into Linux and Windows.</p></details>
+</section>
+</main>
+<footer><div class="wide">
+  <p>Something is wrong, or missing? <a href="https://github.com/DwayneAkeemReid/luar-ide/issues/new/choose">Tell us on GitHub</a>, or write to reforgedstudiosjm(at)gmail.com.</p>
+  <p class="small">Copyright © 2026 Dwayne Akeem Reid, Reforged Studios Limited, Kingston, Jamaica. All rights reserved. <a href="https://github.com/DwayneAkeemReid/luar-ide/blob/main/LICENSE.txt">Licence</a></p>
+</div></footer>
+<script src="live.js" type="module"></script>
+</body>
+</html>
